@@ -5,9 +5,20 @@ int main(void)
     printf("ENTER YOUR MARKS: ");
     scanf("%d",&marks);
 
-    if(marks >= 50)
+    if(marks >= 50 && marks <=100)
+    {
         printf("You have Passed!");
+        printf("Congratulations!");
+    }
+
+    else if(marks >= 0 && marks <= 49)
+    {
+         printf("You have failed!");
+         printf("Sorry, you have to retake!");
+
+    }
     else
-        printf("You have failed!");
+        printf("Invalid Input!!!\nMarks have to be between 0 and 100");
+
     return 0;
 }
